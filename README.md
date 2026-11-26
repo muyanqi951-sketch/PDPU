@@ -30,6 +30,8 @@ $$out = acc+V_a\times V_b = acc+a_0\cdot b_0+a_1\cdot b_1+...+a_{N-1}\cdot b_{N-
 - **S6: Encode.** The posit encoder performs rounding and packs each components of the final result into the posit output $out$.
 
 ## Getting Started
+For a guided source walkthrough in Chinese, see [PDPU source learning guide](sources/README_ZH.md), including module responsibilities, datapath, pipeline boundaries, and worked examples.
+
 **The PDPU is implemented using SystemVerilog, and the module hierarchy is as follows:**
 
 ```

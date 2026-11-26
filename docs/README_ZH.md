@@ -30,6 +30,8 @@ $$out = acc+V_a\times V_b = acc+a_0\cdot b_0+a_1\cdot b_1+...+a_{N-1}\cdot b_{N-
 - **S6: Encode.** Posit编码器执行舍入操作，并根据最终结果的符号、指数和尾数值编码为Posit格式输出 $out$。
 
 ## 模块层次
+首次阅读源码，建议先看 [源码学习导读](../sources/README_ZH.md)：按数据通路梳理全部模块，包含默认位宽、流水时序、手算示例和推荐阅读顺序。
+
 **PDPU基于SystemVerilog实现，其模块层次结构如下所示：**
 
 ```
